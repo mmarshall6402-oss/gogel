@@ -1,0 +1,12 @@
+Work Item Type,Title,Story Points,Tags,Acceptance Criteria
+User Story,Spike: C# essentials (4h timebox),2,phase1;learning,"Console kata with records, LINQ, nullable refs, async Main; notes in docs/learning.md"
+User Story,Dev environment + Azure DevOps Boards,1,phase1;devops,"Install checks pass; org + project created; tickets imported; Boards connected to GitHub (AB# links)"
+User Story,Solution scaffold + local Postgres,2,phase1;setup,"Domain/Infrastructure/Api + 2 test projects; docker compose Postgres 17; build + test green"
+User Story,"Entities, enums, EF configurations",3,phase1;data,"Phase 1 tables only; decimal money; UTC timestamptz; string enums; CHECK constraints"
+User Story,First migration + seed TaxYear 2025/2026,2,phase1;data,"dotnet ef database update creates schema; TaxYear seeded via HasData"
+User Story,"Tax: rounding, mileage, expense rules",5,phase1;tax,"AwayFromZero rounding; 1000 mi 2026 = 725.00; gas flagged under standard mileage; phone 80 @ 40% = 32.00"
+User Story,"Tax: SE tax, half-SE, set-aside",5,phase1;tax,"net 10000 = 1412.96; net 434 = 61.32; net 433 = 0; half-SE 706.48; wage base applied"
+User Story,Tax: quarters + due dates,3,phase1;tax,"Uneven quarters; weekend/holiday shift; Q4 2027 due 2028-01-18"
+User Story,"API: sessions, earnings, expenses CRUD",5,phase1;api,"DTOs not entities; validation; 400/404; ProblemDetails"
+User Story,API: GET /tax/summary,3,phase1;api,"Gross, deductions + flags, net, SE, half-SE, quarterly set-aside, next due date, QBI note"
+User Story,Integration tests (Testcontainers),3,phase1;tests,"Real Postgres; happy path + 400 + 404 per endpoint"

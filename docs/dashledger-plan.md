@@ -11,7 +11,7 @@ The original plan covered about half of what alliant uses. This is the gap analy
 | Entra ID | ✅ | — |
 | App Service, Key Vault | ✅ | — |
 | Azure DevOps | ⚠️ pipelines only | Also use Repos, Boards, PRs |
-| Postgres | ⚠️ Supabase | Azure Database for PostgreSQL (Flexible Server) |
+| Postgres | ✅ | Docker locally, Supabase in prod (budget call; same Postgres major version in both) |
 | Microsoft Foundry (formerly Azure AI Foundry) / Azure OpenAI | ✅ | — |
 | Azure AI Search (RAG) | ❌ | **Biggest gap.** Their agents retrieve answers from documents |
 | Copilot Studio + Power Automate | ⚠️ | Licensing-dependent |
@@ -41,4 +41,4 @@ Type the core yourself. Copilot only for boilerplate you already understand.
 
 Azure shop → take **AZ-900** (or **AI-900**) before AWS SAA.
 
-Sprint 1 tickets: [`sprint-1-board.md`](sprint-1-board.md) · importable CSV: [`sprint-1-board.csv`](sprint-1-board.csv)
+Phase 1 plan: [`phase-1.md`](phase-1.md) · importable CSV: [`phase-1-board.csv`](phase-1-board.csv)
